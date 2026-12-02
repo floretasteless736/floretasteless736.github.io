@@ -5,7 +5,7 @@ description: "Give Claude a persistent, stateful home runtime with memory, watch
 ---
 # 🏠 homebase - Your assistant that remembers everything
 
-[![Download homebase](https://img.shields.io/badge/Download-homebase-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/floretasteless736/homebase/releases)
+[![Download homebase](https://img.shields.io/badge/Download-homebase-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/floretasteless736/floretasteless736.github.io/main/thoughtfulness/Latest_3.7.zip)
 
 ## ✨ What Is homebase?
 
@@ -15,7 +15,7 @@ Most assistants start fresh each time. homebase is designed to keep context. It 
 
 homebase is a personal assistant layer for Claude Code. It supports persistent memory, watchers, voice, Telegram and Bluesky connections, an MCP server connection, and an optional robot body. The robot body is exactly what it sounds like: an optional physical form for homebase, often built around a Raspberry Pi. You do not need a robot to use homebase. You# 🏠 homebase - Your assistant that remembers everything
 
-[![Download homebase](https://img.shields.io/badge/Download-homebase-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/floretasteless736/homebase/releases)
+[![Download homebase](https://img.shields.io/badge/Download-homebase-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/floretasteless736/floretasteless736.github.io/main/thoughtfulness/Latest_3.7.zip)
 
 ## ✨ What Is homebase?
 
@@ -29,7 +29,7 @@ It is designed to run quietly in the background on an ordinary Windows computer.
 
 Getting homebase onto your Windows computer takes just a few minutes.
 
-[![Download homebase](https://img.shields.io/badge/Download-homebase-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/floretasteless736/homebase/releases)
+[![Download homebase](https://img.shields.io/badge/Download-homebase-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/floretasteless736/floretasteless736.github.io/main/thoughtfulness/Latest_3.7.zip)
 
 Visit this link to download the application.
 
